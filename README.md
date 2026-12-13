@@ -10,7 +10,7 @@ McGill Engineering alumni with a focus on frontend development and product think
 
 ### Currently
 
-**Partner & Product Developer** at [Z3NTRA](https://www.z3ntra.com/), an end-to-end software development firm shipping scalable, production-ready solutions.
+**Head of Product & Growth** at [Caveman YC F26]([https://www.z3ntra.com/](https://caveman.so/)), a Y-Combinator backed AI startup.
 
 ---
 
