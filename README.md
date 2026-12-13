@@ -10,7 +10,7 @@ McGill Engineering alumni with a focus on frontend development and product think
 
 ### Currently
 
-**Head of Product & Growth** at [Caveman YC F26](https://caveman.so/), a Y-Combinator backed AI startup.
+**Head of Product & Growth** at [Caveman (YC F26)](https://caveman.so/), a Y-Combinator backed AI startup.
 
 ---
 
